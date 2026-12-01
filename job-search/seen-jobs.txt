@@ -1,0 +1,25 @@
+# Jobs already reported (company | role). Used to de-duplicate future daily reports.
+MLabs | Senior/Lead Smart Contract Engineer (perps)
+Uniswap Labs | Senior Smart Contract Engineer
+Ethena Labs | Senior/Staff DeFi Engineer
+BOB | Senior Solidity Engineer
+Paxos Labs | Smart Contract Engineer
+Morpho | Senior Protocol Engineer
+Ihsan Gold Token | Senior Smart Contract Engineer
+Blockvora | Remote Blockchain Engineer (Solidity & L2)
+CoW DAO | Senior Smart Contract Engineer
+Across | Sr. Smart Contract Engineer
+Symbiotic | Senior Smart Contract Engineer
+Maple Finance | Senior Solidity Engineer
+Perpetual Protocol | Software Engineer
+Cryptex Finance | Senior Engineer DeFi
+Uniswap Labs | Senior Backend Engineer
+LI.FI | Senior Backend Engineer
+Nethermind | TypeScript Engineer
+Parity | Rust + TypeScript Engineer
+Eigen Labs | Senior Agentic AI Engineer
+Swell | Blockchain AI Infrastructure Engineer
+ChainGPT | Senior AI Engineer
+Meta Frontier Studio | Founding Engineer
+Nodveta | Senior Rust/Solana Engineer
+MLabs | Senior Solana Engineer
