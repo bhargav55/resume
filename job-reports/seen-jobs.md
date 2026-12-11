@@ -1,0 +1,2 @@
+# Jobs already reported (used to dedupe daily runs)
+- 2026-12-11: BOB Senior Solidity; Saifuro AI Engineer (Agents, Web3); Perps DEX Senior/Lead SC (Jooble); Ritual SC Engineer; Chainlink CCIP Senior SC; Concrete Senior Solidity; Ondo Senior SC; Pod Network SC; Noble Solidity; Apr Senior/Staff SC; G-20 Group SC; Namefi SC (AI); Ether.fi SC Lead; Paxos Labs SC; Maple Senior Solidity; LayerZero Backend; Uniform Labs Solidity
